@@ -1,7 +1,11 @@
 # Titanic-Survival-Prediction
 
 ## Project Overview
+Project ini bertujuan untuk memprediksi kemungkinan penumpang kapal Titanic selamat atau tidak menggunakan algoritma Machine Learning dengan pendekatan klasifikasi. Prediksi dilakukan berdasarkan informasi penumpang, seperti usia, jenis kelamin, kelas tiket, dan beberapa fitur lainnya.
 
+Dalam project ini, digunakan tiga algoritma klasifikasi, yaitu Logistic Regression, Decision Tree, dan Random Forest. Ketiga model dibandingkan berdasarkan metrik evaluasi Accuracy, Precision, Recall, dan F1-Score untuk mengetahui model dengan performa terbaik.
+
+Model terpilih kemudian digunakan untuk memprediksi status keselamatan penumpang pada dataset test
 ## Dataset
 Dataset yang digunakan dalam project ini bersumber dari Kaggle melalui kompetisi Titanic - Machine Learning from Disaster. Dataset berisi informasi penumpang kapal Titanic yang dibagi menjadi dua file, yaitu train.csv dan test.csv.
 
@@ -24,10 +28,25 @@ Adapun variabel yang tersedia dalam dataset meliputi:
 variable survival digunakan sebagai target sedangkat variable lainnya sebagia kandidat fitur. 
 ## Tools & Libraries
 
+Project ini menggunakan Python sebagai bahasa pemrograman dengan bantuan beberapa tools dan library berikut:
+
+| Tools / Libraries | Kegunaan |
+|:---|:---|
+| Google Colab | Menjalankan dan mengembangkan kode Python secara online. |
+| Pandas | Membaca, mengolah, dan menganalisis dataset. |
+| NumPy | Melakukan operasi numerik dan pengolahan data. |
+| Matplotlib | Membuat visualisasi data dalam bentuk grafik. |
+| Seaborn | Membuat visualisasi statistik dan eksplorasi data. |
+| Scikit-learn | Melakukan preprocessing, membangun model Machine Learning, dan mengevaluasi performanya. |
+
+**Algoritma yang digunakan:**
+- Logistic Regression
+- Decision Tree
+- Random Forest
 ## Project Workflow
 
 ## Model Comparison
 
 ## Results
 
-# Conclusion
+## Conclusion
